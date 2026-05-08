@@ -18,7 +18,7 @@
         <twiteer4j.version>3.0.6</twiteer4j.version>
         <jackson.version>1.8.6</jackson.version>
         <surefire.version>2.10</surefire.version>
-        <opennlp.version>1.6.0</opennlp.version>
+        <opennlp.version>2.5.9</opennlp.version>
         <spark.version>1.5.2</spark.version>
         <commonsLogging.version>1.2</commonsLogging.version>
         <compiler.srcversion>1.8</compiler.srcversion>
